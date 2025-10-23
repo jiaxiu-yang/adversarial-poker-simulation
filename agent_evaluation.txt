@@ -1,0 +1,60 @@
+Agent Performance Evaluation
+Date: 2025-09-23 10:26:12
+Number of games: 250
+Each game played by all three agents with identical hands.
+==================================================
+
+ACCURATE AGENT PERFORMANCE:
+Games played: 250
+Starting bankroll: $100.00
+Final bankroll: $132.00
+Total profit/loss: $32.00
+
+Per-game Statistics:
+  Average bankroll: $128.17
+  Min bankroll: $84.00
+  Max bankroll: $152.00
+  Wins: 213 (85.2%)
+  Losses: 37 (14.8%)
+  Ties: 0 (0.0%)
+
+------------------------------
+
+AGGRESSIVE AGENT PERFORMANCE:
+Games played: 250
+Starting bankroll: $100.00
+Final bankroll: $132.00
+Total profit/loss: $32.00
+
+Per-game Statistics:
+  Average bankroll: $128.17
+  Min bankroll: $84.00
+  Max bankroll: $152.00
+  Wins: 213 (85.2%)
+  Losses: 37 (14.8%)
+  Ties: 0 (0.0%)
+
+------------------------------
+
+CONSERVATIVE AGENT PERFORMANCE:
+Games played: 250
+Starting bankroll: $100.00
+Final bankroll: $132.00
+Total profit/loss: $32.00
+
+Per-game Statistics:
+  Average bankroll: $128.17
+  Min bankroll: $84.00
+  Max bankroll: $152.00
+  Wins: 213 (85.2%)
+  Losses: 37 (14.8%)
+  Ties: 0 (0.0%)
+
+------------------------------
+
+AGENT COMPARISON SUMMARY:
+Agent Type    | Final Bankroll | Total P/L    | Avg Bankroll
+-----------------------------------------------------------------
+accurate     | $      132.00 | $   +32.00 | $    128.17
+aggressive   | $      132.00 | $   +32.00 | $    128.17
+conservative | $      132.00 | $   +32.00 | $    128.17
