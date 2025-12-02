@@ -1,0 +1,1031 @@
+After 600 games: P1=$255.27, P2=$144.73
+After 650 games: P1=$252.17, P2=$147.83
+After 700 games: P1=$267.23, P2=$132.77
+After 750 games: P1=$267.97, P2=$132.03
+After 800 games: P1=$278.03, P2=$121.97
+After 850 games: P1=$285.75, P2=$114.25
+After 900 games: P1=$283.81, P2=$116.19
+After 950 games: P1=$285.18, P2=$114.82
+After 1000 games: P1=$298.29, P2=$101.71
+After 1050 games: P1=$312.32, P2=$87.68
+After 1100 games: P1=$317.83, P2=$82.17
+After 1150 games: P1=$318.40, P2=$81.60
+After 1200 games: P1=$330.04, P2=$69.96
+After 1250 games: P1=$325.53, P2=$74.47
+After 1300 games: P1=$325.95, P2=$74.05
+After 1350 games: P1=$310.55, P2=$89.45
+After 1400 games: P1=$313.87, P2=$86.13
+After 1450 games: P1=$318.84, P2=$81.16
+After 1500 games: P1=$339.46, P2=$60.54
+After 1550 games: P1=$338.90, P2=$61.10
+After 1600 games: P1=$330.50, P2=$69.50
+After 1650 games: P1=$331.83, P2=$68.17
+After 1700 games: P1=$342.04, P2=$57.96
+After 1750 games: P1=$333.95, P2=$66.05
+After 1800 games: P1=$333.57, P2=$66.43
+After 1850 games: P1=$326.96, P2=$73.04
+After 1900 games: P1=$322.85, P2=$77.15
+After 1950 games: P1=$317.97, P2=$82.03
+After 2000 games: P1=$313.39, P2=$86.61
+After 2050 games: P1=$314.78, P2=$85.22
+After 2100 games: P1=$327.70, P2=$72.30
+After 2150 games: P1=$324.55, P2=$75.45
+After 2200 games: P1=$319.70, P2=$80.30
+After 2250 games: P1=$315.21, P2=$84.79
+After 2300 games: P1=$326.47, P2=$73.53
+After 2350 games: P1=$327.84, P2=$72.16
+After 2400 games: P1=$343.62, P2=$56.38
+After 2450 games: P1=$343.08, P2=$56.92
+After 2500 games: P1=$342.22, P2=$57.78
+After 2550 games: P1=$336.75, P2=$63.25
+After 2600 games: P1=$355.46, P2=$44.54
+After 2650 games: P1=$353.30, P2=$46.70
+After 2700 games: P1=$363.95, P2=$36.05
+After 2750 games: P1=$355.42, P2=$44.58
+After 2800 games: P1=$347.42, P2=$52.58
+After 2850 games: P1=$352.71, P2=$47.29
+After 2900 games: P1=$333.43, P2=$66.57
+After 2950 games: P1=$338.31, P2=$61.69
+After 3000 games: P1=$328.54, P2=$71.46
+After 3050 games: P1=$327.74, P2=$72.26
+After 3100 games: P1=$340.24, P2=$59.76
+After 3150 games: P1=$325.59, P2=$74.41
+After 3200 games: P1=$338.73, P2=$61.27
+After 3250 games: P1=$354.56, P2=$45.44
+After 3300 games: P1=$347.84, P2=$52.16
+After 3350 games: P1=$344.91, P2=$55.09
+After 3400 games: P1=$347.99, P2=$52.01
+After 3450 games: P1=$340.76, P2=$59.24
+After 3500 games: P1=$354.17, P2=$45.83
+After 3550 games: P1=$355.55, P2=$44.45
+After 3600 games: P1=$369.66, P2=$30.34
+After 3650 games: P1=$364.48, P2=$35.52
+After 3700 games: P1=$363.87, P2=$36.13
+After 3750 games: P1=$370.40, P2=$29.60
+After 3800 games: P1=$363.16, P2=$36.84
+After 3850 games: P1=$357.91, P2=$42.09
+After 3900 games: P1=$344.12, P2=$55.88
+After 3950 games: P1=$335.42, P2=$64.58
+After 4000 games: P1=$325.16, P2=$74.84
+After 4050 games: P1=$325.70, P2=$74.30
+After 4100 games: P1=$319.75, P2=$80.25
+After 4150 games: P1=$315.47, P2=$84.53
+After 4200 games: P1=$303.63, P2=$96.37
+After 4250 games: P1=$314.09, P2=$85.91
+After 4300 games: P1=$311.56, P2=$88.44
+After 4350 games: P1=$307.30, P2=$92.70
+After 4400 games: P1=$326.72, P2=$73.28
+After 4450 games: P1=$325.84, P2=$74.16
+After 4500 games: P1=$328.75, P2=$71.25
+After 4550 games: P1=$335.02, P2=$64.98
+After 4600 games: P1=$334.43, P2=$65.57
+After 4650 games: P1=$315.96, P2=$84.04
+After 4700 games: P1=$335.04, P2=$64.96
+After 4750 games: P1=$343.11, P2=$56.89
+After 4800 games: P1=$347.29, P2=$52.71
+After 4850 games: P1=$340.07, P2=$59.93
+After 4900 games: P1=$346.75, P2=$53.25
+After 4950 games: P1=$329.25, P2=$70.75
+After 5000 games: P1=$336.08, P2=$63.92
+
+======================================================================
+FINAL RESULTS: ACCURATE vs ACCURATE
+Player 1 (accurate): $336.08
+Player 2 (accurate): $63.92
+Games played: 5000
+======================================================================
+
+
+======================================================================
+MATCHUP: ACCURATE (P1) vs AGGRESSIVE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 100
+======================================================================
+After 50 games: P1=$222.50, P2=$177.50
+After 100 games: P1=$226.47, P2=$173.53
+After 150 games: P1=$225.35, P2=$174.65
+After 200 games: P1=$235.22, P2=$164.78
+After 250 games: P1=$224.55, P2=$175.45
+After 300 games: P1=$217.69, P2=$182.31
+After 350 games: P1=$224.14, P2=$175.86
+After 400 games: P1=$218.84, P2=$181.16
+After 450 games: P1=$237.10, P2=$162.90
+After 500 games: P1=$252.34, P2=$147.66
+After 550 games: P1=$279.59, P2=$120.41
+After 600 games: P1=$283.06, P2=$116.94
+After 650 games: P1=$279.98, P2=$120.02
+After 700 games: P1=$299.43, P2=$100.57
+After 750 games: P1=$308.68, P2=$91.32
+After 800 games: P1=$317.71, P2=$82.29
+After 850 games: P1=$326.99, P2=$73.01
+After 900 games: P1=$321.55, P2=$78.45
+After 950 games: P1=$330.61, P2=$69.39
+After 1000 games: P1=$343.73, P2=$56.27
+After 1050 games: P1=$350.73, P2=$49.27
+After 1100 games: P1=$356.24, P2=$43.76
+After 1150 games: P1=$358.14, P2=$41.86
+After 1200 games: P1=$369.05, P2=$30.95
+After 1250 games: P1=$367.35, P2=$32.65
+After 1300 games: P1=$368.52, P2=$31.48
+After 1350 games: P1=$353.82, P2=$46.18
+After 1400 games: P1=$360.28, P2=$39.72
+After 1450 games: P1=$356.26, P2=$43.74
+After 1500 games: P1=$362.40, P2=$37.60
+After 1550 games: P1=$361.34, P2=$38.66
+After 1600 games: P1=$352.67, P2=$47.33
+After 1650 games: P1=$358.09, P2=$41.91
+After 1700 games: P1=$361.26, P2=$38.74
+After 1750 games: P1=$356.78, P2=$43.22
+After 1800 games: P1=$354.39, P2=$45.61
+After 1850 games: P1=$352.76, P2=$47.24
+After 1900 games: P1=$345.65, P2=$54.35
+After 1950 games: P1=$339.28, P2=$60.72
+After 2000 games: P1=$344.88, P2=$55.12
+After 2050 games: P1=$345.48, P2=$54.52
+After 2100 games: P1=$362.01, P2=$37.99
+After 2150 games: P1=$363.13, P2=$36.87
+After 2200 games: P1=$360.10, P2=$39.90
+After 2250 games: P1=$360.21, P2=$39.79
+After 2300 games: P1=$372.97, P2=$27.03
+After 2350 games: P1=$371.89, P2=$28.11
+After 2400 games: P1=$375.67, P2=$24.33
+After 2450 games: P1=$375.69, P2=$24.31
+After 2500 games: P1=$369.61, P2=$30.39
+After 2550 games: P1=$363.57, P2=$36.43
+After 2600 games: P1=$383.16, P2=$16.84
+After 2650 games: P1=$386.40, P2=$13.60
+After 2700 games: P1=$380.49, P2=$19.51
+After 2750 games: P1=$371.81, P2=$28.19
+After 2800 games: P1=$366.04, P2=$33.96
+After 2850 games: P1=$374.07, P2=$25.93
+After 2900 games: P1=$365.43, P2=$34.57
+After 2950 games: P1=$368.29, P2=$31.71
+After 3000 games: P1=$356.53, P2=$43.47
+After 3050 games: P1=$355.45, P2=$44.55
+After 3100 games: P1=$365.20, P2=$34.80
+After 3150 games: P1=$350.55, P2=$49.45
+After 3200 games: P1=$365.64, P2=$34.36
+After 3250 games: P1=$374.17, P2=$25.83
+After 3300 games: P1=$368.36, P2=$31.64
+After 3350 games: P1=$366.89, P2=$33.11
+After 3400 games: P1=$370.56, P2=$29.44
+After 3450 games: P1=$362.17, P2=$37.83
+After 3500 games: P1=$376.35, P2=$23.65
+After 3550 games: P1=$377.57, P2=$22.43
+After 3600 games: P1=$387.60, P2=$12.40
+After 3650 games: P1=$379.29, P2=$20.71
+After 3700 games: P1=$374.10, P2=$25.90
+After 3750 games: P1=$379.84, P2=$20.16
+After 3800 games: P1=$364.73, P2=$35.27
+After 3850 games: P1=$362.30, P2=$37.70
+After 3900 games: P1=$349.78, P2=$50.22
+After 3950 games: P1=$345.81, P2=$54.19
+After 4000 games: P1=$338.32, P2=$61.68
+After 4050 games: P1=$341.55, P2=$58.45
+After 4100 games: P1=$344.36, P2=$55.64
+After 4150 games: P1=$341.56, P2=$58.44
+After 4200 games: P1=$331.99, P2=$68.01
+After 4250 games: P1=$346.11, P2=$53.89
+After 4300 games: P1=$342.40, P2=$57.60
+After 4350 games: P1=$340.00, P2=$60.00
+After 4400 games: P1=$347.86, P2=$52.14
+After 4450 games: P1=$347.58, P2=$52.42
+After 4500 games: P1=$351.98, P2=$48.02
+After 4550 games: P1=$355.15, P2=$44.85
+After 4600 games: P1=$350.79, P2=$49.21
+After 4650 games: P1=$333.93, P2=$66.07
+After 4700 games: P1=$355.17, P2=$44.83
+After 4750 games: P1=$363.26, P2=$36.74
+After 4800 games: P1=$369.44, P2=$30.56
+After 4850 games: P1=$362.80, P2=$37.20
+After 4900 games: P1=$371.73, P2=$28.27
+After 4950 games: P1=$355.10, P2=$44.90
+After 5000 games: P1=$361.95, P2=$38.05
+
+======================================================================
+FINAL RESULTS: ACCURATE vs AGGRESSIVE
+Player 1 (accurate): $361.95
+Player 2 (aggressive): $38.05
+Games played: 5000
+======================================================================
+
+
+======================================================================
+MATCHUP: ACCURATE (P1) vs CONSERVATIVE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 100
+======================================================================
+After 50 games: P1=$209.07, P2=$190.93
+After 100 games: P1=$202.33, P2=$197.67
+After 150 games: P1=$194.92, P2=$205.08
+After 200 games: P1=$197.70, P2=$202.30
+After 250 games: P1=$179.31, P2=$220.69
+After 300 games: P1=$167.90, P2=$232.10
+After 350 games: P1=$167.53, P2=$232.47
+After 400 games: P1=$149.72, P2=$250.28
+After 450 games: P1=$145.43, P2=$254.57
+After 500 games: P1=$157.36, P2=$242.64
+After 550 games: P1=$173.50, P2=$226.50
+After 600 games: P1=$173.51, P2=$226.49
+After 650 games: P1=$169.60, P2=$230.40
+After 700 games: P1=$179.68, P2=$220.32
+After 750 games: P1=$179.96, P2=$220.04
+After 800 games: P1=$181.25, P2=$218.75
+After 850 games: P1=$189.55, P2=$210.45
+After 900 games: P1=$182.19, P2=$217.81
+After 950 games: P1=$184.42, P2=$215.58
+After 1000 games: P1=$188.78, P2=$211.22
+After 1050 games: P1=$194.40, P2=$205.60
+After 1100 games: P1=$198.86, P2=$201.14
+After 1150 games: P1=$193.44, P2=$206.56
+After 1200 games: P1=$204.33, P2=$195.67
+After 1250 games: P1=$197.67, P2=$202.33
+After 1300 games: P1=$199.38, P2=$200.62
+After 1350 games: P1=$179.09, P2=$220.91
+After 1400 games: P1=$181.63, P2=$218.37
+After 1450 games: P1=$187.57, P2=$212.43
+After 1500 games: P1=$200.39, P2=$199.61
+After 1550 games: P1=$202.38, P2=$197.62
+After 1600 games: P1=$193.03, P2=$206.97
+After 1650 games: P1=$189.43, P2=$210.57
+After 1700 games: P1=$190.45, P2=$209.55
+After 1750 games: P1=$181.10, P2=$218.90
+After 1800 games: P1=$196.62, P2=$203.38
+After 1850 games: P1=$191.15, P2=$208.85
+After 1900 games: P1=$186.41, P2=$213.59
+After 1950 games: P1=$178.29, P2=$221.71
+After 2000 games: P1=$173.78, P2=$226.22
+After 2050 games: P1=$182.22, P2=$217.78
+After 2100 games: P1=$188.50, P2=$211.50
+After 2150 games: P1=$183.25, P2=$216.75
+After 2200 games: P1=$179.71, P2=$220.29
+After 2250 games: P1=$173.05, P2=$226.95
+After 2300 games: P1=$184.64, P2=$215.36
+After 2350 games: P1=$182.53, P2=$217.47
+After 2400 games: P1=$163.66, P2=$236.34
+After 2450 games: P1=$161.55, P2=$238.45
+After 2500 games: P1=$156.19, P2=$243.81
+After 2550 games: P1=$160.47, P2=$239.53
+After 2600 games: P1=$173.36, P2=$226.64
+After 2650 games: P1=$172.01, P2=$227.99
+After 2700 games: P1=$216.33, P2=$183.67
+After 2750 games: P1=$213.67, P2=$186.33
+After 2800 games: P1=$205.17, P2=$194.83
+After 2850 games: P1=$210.43, P2=$189.57
+After 2900 games: P1=$190.32, P2=$209.68
+After 2950 games: P1=$192.62, P2=$207.38
+After 3000 games: P1=$180.87, P2=$219.13
+After 3050 games: P1=$182.74, P2=$217.26
+After 3100 games: P1=$189.30, P2=$210.70
+After 3150 games: P1=$168.17, P2=$231.83
+After 3200 games: P1=$183.46, P2=$216.54
+After 3250 games: P1=$198.79, P2=$201.21
+After 3300 games: P1=$191.39, P2=$208.61
+After 3350 games: P1=$191.50, P2=$208.50
+After 3400 games: P1=$192.79, P2=$207.21
+After 3450 games: P1=$187.39, P2=$212.61
+After 3500 games: P1=$198.94, P2=$201.06
+After 3550 games: P1=$186.72, P2=$213.28
+After 3600 games: P1=$206.35, P2=$193.65
+After 3650 games: P1=$209.56, P2=$190.44
+After 3700 games: P1=$219.58, P2=$180.42
+After 3750 games: P1=$226.19, P2=$173.81
+After 3800 games: P1=$221.47, P2=$178.53
+After 3850 games: P1=$219.09, P2=$180.91
+After 3900 games: P1=$207.21, P2=$192.79
+After 3950 games: P1=$203.11, P2=$196.89
+After 4000 games: P1=$216.33, P2=$183.67
+After 4050 games: P1=$216.00, P2=$184.00
+After 4100 games: P1=$206.95, P2=$193.05
+After 4150 games: P1=$202.61, P2=$197.39
+After 4200 games: P1=$196.83, P2=$203.17
+After 4250 games: P1=$197.01, P2=$202.99
+After 4300 games: P1=$192.42, P2=$207.58
+After 4350 games: P1=$186.12, P2=$213.88
+After 4400 games: P1=$196.57, P2=$203.43
+After 4450 games: P1=$190.92, P2=$209.08
+After 4500 games: P1=$193.15, P2=$206.85
+After 4550 games: P1=$199.33, P2=$200.67
+After 4600 games: P1=$203.78, P2=$196.22
+After 4650 games: P1=$185.61, P2=$214.39
+After 4700 games: P1=$220.57, P2=$179.43
+After 4750 games: P1=$225.60, P2=$174.40
+After 4800 games: P1=$229.83, P2=$170.17
+After 4850 games: P1=$219.98, P2=$180.02
+After 4900 games: P1=$222.40, P2=$177.60
+After 4950 games: P1=$212.19, P2=$187.81
+After 5000 games: P1=$211.76, P2=$188.24
+
+======================================================================
+FINAL RESULTS: ACCURATE vs CONSERVATIVE
+Player 1 (accurate): $211.76
+Player 2 (conservative): $188.24
+Games played: 5000
+======================================================================
+
+
+
+*** GROUP 2: AGGRESSIVE (Player 1) vs All Player 2 Styles ***
+Seed: 200 (Player 2 gets same hands across all 3 matchups)
+
+======================================================================
+MATCHUP: AGGRESSIVE (P1) vs ACCURATE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 200
+======================================================================
+After 50 games: P1=$177.33, P2=$222.67
+After 100 games: P1=$203.69, P2=$196.31
+After 150 games: P1=$197.65, P2=$202.35
+After 200 games: P1=$212.14, P2=$187.86
+After 250 games: P1=$223.80, P2=$176.20
+After 300 games: P1=$210.86, P2=$189.14
+After 350 games: P1=$220.59, P2=$179.41
+After 400 games: P1=$219.36, P2=$180.64
+After 450 games: P1=$219.01, P2=$180.99
+After 500 games: P1=$203.97, P2=$196.03
+After 550 games: P1=$215.95, P2=$184.05
+After 600 games: P1=$234.55, P2=$165.45
+After 650 games: P1=$234.39, P2=$165.61
+After 700 games: P1=$236.06, P2=$163.94
+After 750 games: P1=$296.36, P2=$103.64
+After 800 games: P1=$284.83, P2=$115.17
+After 850 games: P1=$282.39, P2=$117.61
+After 900 games: P1=$277.86, P2=$122.14
+After 950 games: P1=$283.59, P2=$116.41
+After 1000 games: P1=$278.24, P2=$121.76
+After 1050 games: P1=$265.98, P2=$134.02
+After 1100 games: P1=$252.72, P2=$147.28
+After 1150 games: P1=$262.67, P2=$137.33
+After 1200 games: P1=$275.21, P2=$124.79
+After 1250 games: P1=$258.23, P2=$141.77
+After 1300 games: P1=$255.70, P2=$144.30
+After 1350 games: P1=$248.23, P2=$151.77
+After 1400 games: P1=$280.68, P2=$119.32
+After 1450 games: P1=$273.73, P2=$126.27
+After 1500 games: P1=$262.52, P2=$137.48
+After 1550 games: P1=$281.39, P2=$118.61
+After 1600 games: P1=$296.64, P2=$103.36
+After 1650 games: P1=$275.66, P2=$124.34
+After 1700 games: P1=$257.35, P2=$142.65
+After 1750 games: P1=$252.93, P2=$147.07
+After 1800 games: P1=$248.26, P2=$151.74
+After 1850 games: P1=$237.55, P2=$162.45
+After 1900 games: P1=$231.90, P2=$168.10
+After 1950 games: P1=$225.39, P2=$174.61
+After 2000 games: P1=$231.98, P2=$168.02
+After 2050 games: P1=$229.79, P2=$170.21
+After 2100 games: P1=$211.97, P2=$188.03
+After 2150 games: P1=$225.22, P2=$174.78
+After 2200 games: P1=$245.87, P2=$154.13
+After 2250 games: P1=$228.03, P2=$171.97
+After 2300 games: P1=$229.02, P2=$170.98
+After 2350 games: P1=$202.85, P2=$197.15
+After 2400 games: P1=$204.43, P2=$195.57
+After 2450 games: P1=$187.50, P2=$212.50
+After 2500 games: P1=$177.21, P2=$222.79
+After 2550 games: P1=$173.41, P2=$226.59
+After 2600 games: P1=$212.15, P2=$187.85
+After 2650 games: P1=$200.41, P2=$199.59
+After 2700 games: P1=$209.51, P2=$190.49
+After 2750 games: P1=$207.57, P2=$192.43
+After 2800 games: P1=$195.82, P2=$204.18
+After 2850 games: P1=$219.30, P2=$180.70
+After 2900 games: P1=$198.78, P2=$201.22
+After 2950 games: P1=$176.37, P2=$223.63
+After 3000 games: P1=$175.19, P2=$224.81
+After 3050 games: P1=$154.93, P2=$245.07
+After 3100 games: P1=$168.22, P2=$231.78
+After 3150 games: P1=$177.86, P2=$222.14
+After 3200 games: P1=$199.01, P2=$200.99
+After 3250 games: P1=$195.12, P2=$204.88
+After 3300 games: P1=$217.61, P2=$182.39
+After 3350 games: P1=$236.28, P2=$163.72
+After 3400 games: P1=$222.15, P2=$177.85
+After 3450 games: P1=$233.98, P2=$166.02
+After 3500 games: P1=$252.35, P2=$147.65
+After 3550 games: P1=$269.08, P2=$130.92
+After 3600 games: P1=$287.90, P2=$112.10
+After 3650 games: P1=$280.68, P2=$119.32
+After 3700 games: P1=$269.62, P2=$130.38
+After 3750 games: P1=$266.73, P2=$133.27
+After 3800 games: P1=$252.34, P2=$147.66
+After 3850 games: P1=$264.54, P2=$135.46
+After 3900 games: P1=$245.62, P2=$154.38
+After 3950 games: P1=$221.45, P2=$178.55
+After 4000 games: P1=$215.84, P2=$184.16
+After 4050 games: P1=$208.68, P2=$191.32
+After 4100 games: P1=$189.99, P2=$210.01
+After 4150 games: P1=$186.06, P2=$213.94
+After 4200 games: P1=$207.40, P2=$192.60
+After 4250 games: P1=$220.51, P2=$179.49
+After 4300 games: P1=$231.56, P2=$168.44
+After 4350 games: P1=$215.41, P2=$184.59
+After 4400 games: P1=$189.58, P2=$210.42
+After 4450 games: P1=$199.78, P2=$200.22
+After 4500 games: P1=$183.81, P2=$216.19
+After 4550 games: P1=$176.06, P2=$223.94
+After 4600 games: P1=$160.78, P2=$239.22
+After 4650 games: P1=$151.95, P2=$248.05
+After 4700 games: P1=$176.25, P2=$223.75
+After 4750 games: P1=$155.95, P2=$244.05
+After 4800 games: P1=$194.80, P2=$205.20
+After 4850 games: P1=$190.53, P2=$209.47
+After 4900 games: P1=$172.02, P2=$227.98
+After 4950 games: P1=$169.24, P2=$230.76
+After 5000 games: P1=$210.67, P2=$189.33
+
+======================================================================
+FINAL RESULTS: AGGRESSIVE vs ACCURATE
+Player 1 (aggressive): $210.67
+Player 2 (accurate): $189.33
+Games played: 5000
+======================================================================
+
+
+======================================================================
+MATCHUP: AGGRESSIVE (P1) vs AGGRESSIVE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 200
+======================================================================
+After 50 games: P1=$187.68, P2=$212.32
+After 100 games: P1=$220.73, P2=$179.27
+After 150 games: P1=$238.41, P2=$161.59
+After 200 games: P1=$258.78, P2=$141.22
+After 250 games: P1=$277.15, P2=$122.85
+After 300 games: P1=$264.26, P2=$135.74
+After 350 games: P1=$285.21, P2=$114.79
+After 400 games: P1=$286.95, P2=$113.05
+After 450 games: P1=$286.44, P2=$113.56
+After 500 games: P1=$270.64, P2=$129.36
+After 550 games: P1=$279.84, P2=$120.16
+After 600 games: P1=$314.02, P2=$85.98
+After 650 games: P1=$315.86, P2=$84.14
+After 700 games: P1=$318.22, P2=$81.78
+After 750 games: P1=$362.65, P2=$37.35
+After 800 games: P1=$354.33, P2=$45.67
+After 850 games: P1=$353.22, P2=$46.78
+After 900 games: P1=$349.89, P2=$50.11
+After 950 games: P1=$355.64, P2=$44.36
+After 1000 games: P1=$352.65, P2=$47.35
+After 1050 games: P1=$340.40, P2=$59.60
+After 1100 games: P1=$327.08, P2=$72.92
+After 1150 games: P1=$337.51, P2=$62.49
+After 1200 games: P1=$352.79, P2=$47.21
+After 1250 games: P1=$339.07, P2=$60.93
+After 1300 games: P1=$342.54, P2=$57.46
+After 1350 games: P1=$339.72, P2=$60.28
+After 1400 games: P1=$355.75, P2=$44.25
+After 1450 games: P1=$349.05, P2=$50.95
+After 1500 games: P1=$335.22, P2=$64.78
+After 1550 games: P1=$352.71, P2=$47.29
+After 1600 games: P1=$356.16, P2=$43.84
+After 1650 games: P1=$336.01, P2=$63.99
+After 1700 games: P1=$318.85, P2=$81.15
+After 1750 games: P1=$316.50, P2=$83.50
+After 1800 games: P1=$313.37, P2=$86.63
+After 1850 games: P1=$300.85, P2=$99.15
+After 1900 games: P1=$301.48, P2=$98.52
+After 1950 games: P1=$303.65, P2=$96.35
+After 2000 games: P1=$309.88, P2=$90.12
+After 2050 games: P1=$313.55, P2=$86.45
+After 2100 games: P1=$305.94, P2=$94.06
+After 2150 games: P1=$324.37, P2=$75.63
+After 2200 games: P1=$332.38, P2=$67.62
+After 2250 games: P1=$319.14, P2=$80.86
+After 2300 games: P1=$323.89, P2=$76.11
+After 2350 games: P1=$296.68, P2=$103.32
+After 2400 games: P1=$294.21, P2=$105.79
+After 2450 games: P1=$291.43, P2=$108.57
+After 2500 games: P1=$283.91, P2=$116.09
+After 2550 games: P1=$280.20, P2=$119.80
+After 2600 games: P1=$321.00, P2=$79.00
+After 2650 games: P1=$312.08, P2=$87.92
+After 2700 games: P1=$326.62, P2=$73.38
+After 2750 games: P1=$328.30, P2=$71.70
+After 2800 games: P1=$319.17, P2=$80.83
+After 2850 games: P1=$344.06, P2=$55.94
+After 2900 games: P1=$321.35, P2=$78.65
+After 2950 games: P1=$300.82, P2=$99.18
+After 3000 games: P1=$300.09, P2=$99.91
+After 3050 games: P1=$281.70, P2=$118.30
+After 3100 games: P1=$296.20, P2=$103.80
+After 3150 games: P1=$310.02, P2=$89.98
+After 3200 games: P1=$310.04, P2=$89.96
+After 3250 games: P1=$308.40, P2=$91.60
+After 3300 games: P1=$334.76, P2=$65.24
+After 3350 games: P1=$335.11, P2=$64.89
+After 3400 games: P1=$323.31, P2=$76.69
+After 3450 games: P1=$333.38, P2=$66.62
+After 3500 games: P1=$350.08, P2=$49.92
+After 3550 games: P1=$348.35, P2=$51.65
+After 3600 games: P1=$356.78, P2=$43.22
+After 3650 games: P1=$350.54, P2=$49.46
+After 3700 games: P1=$360.98, P2=$39.02
+After 3750 games: P1=$359.12, P2=$40.88
+After 3800 games: P1=$336.70, P2=$63.30
+After 3850 games: P1=$344.29, P2=$55.71
+After 3900 games: P1=$329.50, P2=$70.50
+After 3950 games: P1=$315.64, P2=$84.36
+After 4000 games: P1=$309.64, P2=$90.36
+After 4050 games: P1=$302.30, P2=$97.70
+After 4100 games: P1=$285.88, P2=$114.12
+After 4150 games: P1=$279.40, P2=$120.60
+After 4200 games: P1=$276.18, P2=$123.82
+After 4250 games: P1=$291.32, P2=$108.68
+After 4300 games: P1=$268.82, P2=$131.18
+After 4350 games: P1=$257.77, P2=$142.23
+After 4400 games: P1=$232.59, P2=$167.41
+After 4450 games: P1=$245.22, P2=$154.78
+After 4500 games: P1=$238.33, P2=$161.67
+After 4550 games: P1=$237.05, P2=$162.95
+After 4600 games: P1=$224.40, P2=$175.60
+After 4650 games: P1=$233.47, P2=$166.53
+After 4700 games: P1=$262.65, P2=$137.35
+After 4750 games: P1=$250.71, P2=$149.29
+After 4800 games: P1=$298.33, P2=$101.67
+After 4850 games: P1=$289.74, P2=$110.26
+After 4900 games: P1=$273.50, P2=$126.50
+After 4950 games: P1=$276.60, P2=$123.40
+After 5000 games: P1=$293.20, P2=$106.80
+
+======================================================================
+FINAL RESULTS: AGGRESSIVE vs AGGRESSIVE
+Player 1 (aggressive): $293.20
+Player 2 (aggressive): $106.80
+Games played: 5000
+======================================================================
+
+
+======================================================================
+MATCHUP: AGGRESSIVE (P1) vs CONSERVATIVE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 200
+======================================================================
+After 50 games: P1=$183.64, P2=$216.36
+After 100 games: P1=$186.79, P2=$213.21
+After 150 games: P1=$180.71, P2=$219.29
+After 200 games: P1=$195.10, P2=$204.90
+After 250 games: P1=$210.79, P2=$189.21
+After 300 games: P1=$198.45, P2=$201.55
+After 350 games: P1=$216.01, P2=$183.99
+After 400 games: P1=$218.41, P2=$181.59
+After 450 games: P1=$205.90, P2=$194.10
+After 500 games: P1=$193.44, P2=$206.56
+After 550 games: P1=$207.23, P2=$192.77
+After 600 games: P1=$209.82, P2=$190.18
+After 650 games: P1=$198.61, P2=$201.39
+After 700 games: P1=$189.33, P2=$210.67
+After 750 games: P1=$239.76, P2=$160.24
+After 800 games: P1=$225.43, P2=$174.57
+After 850 games: P1=$239.03, P2=$160.97
+After 900 games: P1=$238.51, P2=$161.49
+After 950 games: P1=$246.78, P2=$153.22
+After 1000 games: P1=$241.47, P2=$158.53
+After 1050 games: P1=$225.99, P2=$174.01
+After 1100 games: P1=$212.10, P2=$187.90
+After 1150 games: P1=$214.01, P2=$185.99
+After 1200 games: P1=$219.50, P2=$180.50
+After 1250 games: P1=$196.78, P2=$203.22
+After 1300 games: P1=$196.86, P2=$203.14
+After 1350 games: P1=$217.83, P2=$182.17
+After 1400 games: P1=$225.47, P2=$174.53
+After 1450 games: P1=$209.86, P2=$190.14
+After 1500 games: P1=$200.37, P2=$199.63
+After 1550 games: P1=$238.61, P2=$161.39
+After 1600 games: P1=$247.18, P2=$152.82
+After 1650 games: P1=$221.99, P2=$178.01
+After 1700 games: P1=$199.77, P2=$200.23
+After 1750 games: P1=$187.61, P2=$212.39
+After 1800 games: P1=$190.79, P2=$209.21
+After 1850 games: P1=$176.35, P2=$223.65
+After 1900 games: P1=$175.78, P2=$224.22
+After 1950 games: P1=$167.93, P2=$232.07
+After 2000 games: P1=$218.61, P2=$181.39
+After 2050 games: P1=$216.39, P2=$183.61
+After 2100 games: P1=$205.10, P2=$194.90
+After 2150 games: P1=$200.21, P2=$199.79
+After 2200 games: P1=$215.73, P2=$184.27
+After 2250 games: P1=$195.64, P2=$204.36
+After 2300 games: P1=$198.98, P2=$201.02
+After 2350 games: P1=$173.70, P2=$226.30
+After 2400 games: P1=$167.20, P2=$232.80
+After 2450 games: P1=$153.37, P2=$246.63
+After 2500 games: P1=$134.23, P2=$265.77
+After 2550 games: P1=$121.88, P2=$278.12
+After 2600 games: P1=$148.82, P2=$251.18
+After 2650 games: P1=$133.47, P2=$266.53
+After 2700 games: P1=$145.36, P2=$254.64
+After 2750 games: P1=$147.77, P2=$252.23
+After 2800 games: P1=$138.99, P2=$261.01
+After 2850 games: P1=$160.95, P2=$239.05
+After 2900 games: P1=$148.46, P2=$251.54
+After 2950 games: P1=$128.79, P2=$271.21
+After 3000 games: P1=$131.36, P2=$268.64
+After 3050 games: P1=$106.64, P2=$293.36
+After 3100 games: P1=$120.51, P2=$279.49
+After 3150 games: P1=$128.85, P2=$271.15
+After 3200 games: P1=$143.51, P2=$256.49
+After 3250 games: P1=$128.11, P2=$271.89
+After 3300 games: P1=$142.02, P2=$257.98
+After 3350 games: P1=$151.72, P2=$248.28
+After 3400 games: P1=$139.05, P2=$260.95
+After 3450 games: P1=$153.90, P2=$246.10
+After 3500 games: P1=$177.54, P2=$222.46
+After 3550 games: P1=$189.97, P2=$210.03
+After 3600 games: P1=$206.00, P2=$194.00
+After 3650 games: P1=$191.83, P2=$208.17
+After 3700 games: P1=$186.60, P2=$213.40
+After 3750 games: P1=$186.27, P2=$213.73
+After 3800 games: P1=$163.19, P2=$236.81
+After 3850 games: P1=$170.43, P2=$229.57
+After 3900 games: P1=$149.37, P2=$250.63
+After 3950 games: P1=$124.54, P2=$275.46
+After 4000 games: P1=$103.58, P2=$296.42
+After 4050 games: P1=$124.06, P2=$275.94
+After 4100 games: P1=$112.80, P2=$287.20
+After 4150 games: P1=$97.91, P2=$302.09
+After 4200 games: P1=$111.09, P2=$288.91
+After 4250 games: P1=$122.79, P2=$277.21
+After 4300 games: P1=$113.52, P2=$286.48
+After 4350 games: P1=$98.04, P2=$301.96
+After 4400 games: P1=$73.29, P2=$326.71
+After 4450 games: P1=$89.28, P2=$310.72
+After 4500 games: P1=$81.53, P2=$318.47
+After 4550 games: P1=$86.93, P2=$313.07
+After 4600 games: P1=$103.60, P2=$296.40
+After 4650 games: P1=$92.65, P2=$307.35
+After 4700 games: P1=$99.71, P2=$300.29
+After 4750 games: P1=$75.70, P2=$324.30
+After 4800 games: P1=$97.82, P2=$302.18
+After 4850 games: P1=$83.77, P2=$316.23
+After 4900 games: P1=$70.90, P2=$329.10
+After 4950 games: P1=$58.51, P2=$341.49
+After 5000 games: P1=$84.54, P2=$315.46
+
+======================================================================
+FINAL RESULTS: AGGRESSIVE vs CONSERVATIVE
+Player 1 (aggressive): $84.54
+Player 2 (conservative): $315.46
+Games played: 5000
+======================================================================
+
+
+
+*** GROUP 3: CONSERVATIVE (Player 1) vs All Player 2 Styles ***
+Seed: 300 (Player 2 gets same hands across all 3 matchups)
+
+======================================================================
+MATCHUP: CONSERVATIVE (P1) vs ACCURATE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 300
+======================================================================
+After 50 games: P1=$206.83, P2=$193.17
+After 100 games: P1=$217.36, P2=$182.64
+After 150 games: P1=$233.88, P2=$166.12
+After 200 games: P1=$234.54, P2=$165.46
+After 250 games: P1=$229.96, P2=$170.04
+After 300 games: P1=$238.40, P2=$161.60
+After 350 games: P1=$241.62, P2=$158.38
+After 400 games: P1=$250.12, P2=$149.88
+After 450 games: P1=$244.13, P2=$155.87
+After 500 games: P1=$233.56, P2=$166.44
+After 550 games: P1=$240.87, P2=$159.13
+After 600 games: P1=$236.05, P2=$163.95
+After 650 games: P1=$233.40, P2=$166.60
+After 700 games: P1=$215.31, P2=$184.69
+After 750 games: P1=$240.58, P2=$159.42
+After 800 games: P1=$245.69, P2=$154.31
+After 850 games: P1=$255.29, P2=$144.71
+After 900 games: P1=$251.97, P2=$148.03
+After 950 games: P1=$265.48, P2=$134.52
+After 1000 games: P1=$267.84, P2=$132.16
+After 1050 games: P1=$261.59, P2=$138.41
+After 1100 games: P1=$260.02, P2=$139.98
+After 1150 games: P1=$268.53, P2=$131.47
+After 1200 games: P1=$271.46, P2=$128.54
+After 1250 games: P1=$287.22, P2=$112.78
+After 1300 games: P1=$297.79, P2=$102.21
+After 1350 games: P1=$307.86, P2=$92.14
+After 1400 games: P1=$307.67, P2=$92.33
+After 1450 games: P1=$318.86, P2=$81.14
+After 1500 games: P1=$334.05, P2=$65.95
+After 1550 games: P1=$336.05, P2=$63.95
+After 1600 games: P1=$335.75, P2=$64.25
+After 1650 games: P1=$339.61, P2=$60.39
+After 1700 games: P1=$328.93, P2=$71.07
+After 1750 games: P1=$328.07, P2=$71.93
+After 1800 games: P1=$331.95, P2=$68.05
+After 1850 games: P1=$348.53, P2=$51.47
+After 1900 games: P1=$341.09, P2=$58.91
+After 1950 games: P1=$337.48, P2=$62.52
+After 2000 games: P1=$343.39, P2=$56.61
+After 2050 games: P1=$342.04, P2=$57.96
+After 2100 games: P1=$321.25, P2=$78.75
+After 2150 games: P1=$324.74, P2=$75.26
+After 2200 games: P1=$331.93, P2=$68.07
+After 2250 games: P1=$334.54, P2=$65.46
+After 2300 games: P1=$332.10, P2=$67.90
+After 2350 games: P1=$338.90, P2=$61.10
+After 2400 games: P1=$344.75, P2=$55.25
+After 2450 games: P1=$342.97, P2=$57.03
+After 2500 games: P1=$352.87, P2=$47.13
+After 2550 games: P1=$353.30, P2=$46.70
+After 2600 games: P1=$351.89, P2=$48.11
+After 2650 games: P1=$341.25, P2=$58.75
+After 2700 games: P1=$344.71, P2=$55.29
+After 2750 games: P1=$337.83, P2=$62.17
+After 2800 games: P1=$335.09, P2=$64.91
+After 2850 games: P1=$329.33, P2=$70.67
+After 2900 games: P1=$329.22, P2=$70.78
+After 2950 games: P1=$329.19, P2=$70.81
+After 3000 games: P1=$341.66, P2=$58.34
+After 3050 games: P1=$334.01, P2=$65.99
+After 3100 games: P1=$352.80, P2=$47.20
+After 3150 games: P1=$376.31, P2=$23.69
+After 3200 games: P1=$383.80, P2=$16.20
+After 3250 games: P1=$392.55, P2=$7.45
+After 3300 games: P1=$399.55, P2=$0.45
+After 3350 games: P1=$399.55, P2=$0.45
+After 3400 games: P1=$399.55, P2=$0.45
+After 3450 games: P1=$399.55, P2=$0.45
+After 3500 games: P1=$399.55, P2=$0.45
+After 3550 games: P1=$399.55, P2=$0.45
+After 3600 games: P1=$399.55, P2=$0.45
+After 3650 games: P1=$399.55, P2=$0.45
+After 3700 games: P1=$399.55, P2=$0.45
+After 3750 games: P1=$399.55, P2=$0.45
+After 3800 games: P1=$399.55, P2=$0.45
+After 3850 games: P1=$399.55, P2=$0.45
+After 3900 games: P1=$399.55, P2=$0.45
+After 3950 games: P1=$399.55, P2=$0.45
+After 4000 games: P1=$399.55, P2=$0.45
+After 4050 games: P1=$399.55, P2=$0.45
+After 4100 games: P1=$399.55, P2=$0.45
+After 4150 games: P1=$399.55, P2=$0.45
+After 4200 games: P1=$399.55, P2=$0.45
+After 4250 games: P1=$399.55, P2=$0.45
+After 4300 games: P1=$399.55, P2=$0.45
+After 4350 games: P1=$399.55, P2=$0.45
+After 4400 games: P1=$399.55, P2=$0.45
+After 4450 games: P1=$399.55, P2=$0.45
+After 4500 games: P1=$399.55, P2=$0.45
+After 4550 games: P1=$399.55, P2=$0.45
+After 4600 games: P1=$399.55, P2=$0.45
+After 4650 games: P1=$399.55, P2=$0.45
+After 4700 games: P1=$399.55, P2=$0.45
+After 4750 games: P1=$399.55, P2=$0.45
+After 4800 games: P1=$399.55, P2=$0.45
+After 4850 games: P1=$399.55, P2=$0.45
+After 4900 games: P1=$399.55, P2=$0.45
+After 4950 games: P1=$399.55, P2=$0.45
+After 5000 games: P1=$399.55, P2=$0.45
+
+======================================================================
+FINAL RESULTS: CONSERVATIVE vs ACCURATE
+Player 1 (conservative): $399.55
+Player 2 (accurate): $0.45
+Games played: 5000
+======================================================================
+
+
+======================================================================
+MATCHUP: CONSERVATIVE (P1) vs AGGRESSIVE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 300
+======================================================================
+After 50 games: P1=$202.83, P2=$197.17
+After 100 games: P1=$209.31, P2=$190.69
+After 150 games: P1=$227.89, P2=$172.11
+After 200 games: P1=$229.07, P2=$170.93
+After 250 games: P1=$226.28, P2=$173.72
+After 300 games: P1=$234.51, P2=$165.49
+After 350 games: P1=$237.63, P2=$162.37
+After 400 games: P1=$242.99, P2=$157.01
+After 450 games: P1=$233.74, P2=$166.26
+After 500 games: P1=$219.16, P2=$180.84
+After 550 games: P1=$230.57, P2=$169.43
+After 600 games: P1=$228.78, P2=$171.22
+After 650 games: P1=$265.82, P2=$134.18
+After 700 games: P1=$243.66, P2=$156.34
+After 750 games: P1=$271.67, P2=$128.33
+After 800 games: P1=$276.12, P2=$123.88
+After 850 games: P1=$285.37, P2=$114.63
+After 900 games: P1=$282.85, P2=$117.15
+After 950 games: P1=$296.90, P2=$103.10
+After 1000 games: P1=$301.03, P2=$98.97
+After 1050 games: P1=$295.77, P2=$104.23
+After 1100 games: P1=$301.52, P2=$98.48
+After 1150 games: P1=$306.26, P2=$93.74
+After 1200 games: P1=$310.27, P2=$89.73
+After 1250 games: P1=$327.34, P2=$72.66
+After 1300 games: P1=$339.52, P2=$60.48
+After 1350 games: P1=$335.84, P2=$64.16
+After 1400 games: P1=$341.24, P2=$58.76
+After 1450 games: P1=$350.07, P2=$49.93
+After 1500 games: P1=$366.25, P2=$33.75
+After 1550 games: P1=$367.03, P2=$32.97
+After 1600 games: P1=$367.79, P2=$32.21
+After 1650 games: P1=$371.65, P2=$28.35
+After 1700 games: P1=$354.67, P2=$45.33
+After 1750 games: P1=$356.20, P2=$43.80
+After 1800 games: P1=$361.01, P2=$38.99
+After 1850 games: P1=$373.32, P2=$26.68
+After 1900 games: P1=$366.65, P2=$33.35
+After 1950 games: P1=$361.08, P2=$38.92
+After 2000 games: P1=$360.99, P2=$39.01
+After 2050 games: P1=$357.64, P2=$42.36
+After 2100 games: P1=$339.59, P2=$60.41
+After 2150 games: P1=$339.07, P2=$60.93
+After 2200 games: P1=$342.98, P2=$57.02
+After 2250 games: P1=$341.58, P2=$58.42
+After 2300 games: P1=$348.66, P2=$51.34
+After 2350 games: P1=$358.86, P2=$41.14
+After 2400 games: P1=$363.90, P2=$36.10
+After 2450 games: P1=$363.16, P2=$36.84
+After 2500 games: P1=$374.31, P2=$25.69
+After 2550 games: P1=$372.44, P2=$27.56
+After 2600 games: P1=$368.04, P2=$31.96
+After 2650 games: P1=$357.39, P2=$42.61
+After 2700 games: P1=$358.84, P2=$41.16
+After 2750 games: P1=$347.96, P2=$52.04
+After 2800 games: P1=$341.95, P2=$58.05
+After 2850 games: P1=$334.79, P2=$65.21
+After 2900 games: P1=$337.52, P2=$62.48
+After 2950 games: P1=$338.20, P2=$61.80
+After 3000 games: P1=$355.57, P2=$44.43
+After 3050 games: P1=$345.92, P2=$54.08
+After 3100 games: P1=$363.49, P2=$36.51
+After 3150 games: P1=$387.04, P2=$12.96
+After 3200 games: P1=$394.53, P2=$5.47
+After 3250 games: P1=$399.53, P2=$0.47
+After 3300 games: P1=$399.53, P2=$0.47
+After 3350 games: P1=$399.53, P2=$0.47
+After 3400 games: P1=$399.53, P2=$0.47
+After 3450 games: P1=$399.53, P2=$0.47
+After 3500 games: P1=$399.53, P2=$0.47
+After 3550 games: P1=$399.53, P2=$0.47
+After 3600 games: P1=$399.53, P2=$0.47
+After 3650 games: P1=$399.53, P2=$0.47
+After 3700 games: P1=$399.53, P2=$0.47
+After 3750 games: P1=$399.53, P2=$0.47
+After 3800 games: P1=$399.53, P2=$0.47
+After 3850 games: P1=$399.53, P2=$0.47
+After 3900 games: P1=$399.53, P2=$0.47
+After 3950 games: P1=$399.53, P2=$0.47
+After 4000 games: P1=$399.53, P2=$0.47
+After 4050 games: P1=$399.53, P2=$0.47
+After 4100 games: P1=$399.53, P2=$0.47
+After 4150 games: P1=$399.53, P2=$0.47
+After 4200 games: P1=$399.53, P2=$0.47
+After 4250 games: P1=$399.53, P2=$0.47
+After 4300 games: P1=$399.53, P2=$0.47
+After 4350 games: P1=$399.53, P2=$0.47
+After 4400 games: P1=$399.53, P2=$0.47
+After 4450 games: P1=$399.53, P2=$0.47
+After 4500 games: P1=$399.53, P2=$0.47
+After 4550 games: P1=$399.53, P2=$0.47
+After 4600 games: P1=$399.53, P2=$0.47
+After 4650 games: P1=$399.53, P2=$0.47
+After 4700 games: P1=$399.53, P2=$0.47
+After 4750 games: P1=$399.53, P2=$0.47
+After 4800 games: P1=$399.53, P2=$0.47
+After 4850 games: P1=$399.53, P2=$0.47
+After 4900 games: P1=$399.53, P2=$0.47
+After 4950 games: P1=$399.53, P2=$0.47
+After 5000 games: P1=$399.53, P2=$0.47
+
+======================================================================
+FINAL RESULTS: CONSERVATIVE vs AGGRESSIVE
+Player 1 (conservative): $399.53
+Player 2 (aggressive): $0.47
+Games played: 5000
+======================================================================
+
+
+======================================================================
+MATCHUP: CONSERVATIVE (P1) vs CONSERVATIVE (P2)
+Games: 5000, Kelly Multiplier: 0.25x, Seed: 300
+======================================================================
+After 50 games: P1=$202.03, P2=$197.97
+After 100 games: P1=$206.87, P2=$193.13
+After 150 games: P1=$219.99, P2=$180.01
+After 200 games: P1=$219.92, P2=$180.08
+After 250 games: P1=$211.38, P2=$188.62
+After 300 games: P1=$211.74, P2=$188.26
+After 350 games: P1=$212.32, P2=$187.68
+After 400 games: P1=$219.07, P2=$180.93
+After 450 games: P1=$211.92, P2=$188.08
+After 500 games: P1=$200.28, P2=$199.72
+After 550 games: P1=$204.41, P2=$195.59
+After 600 games: P1=$199.51, P2=$200.49
+After 650 games: P1=$189.44, P2=$210.56
+After 700 games: P1=$173.38, P2=$226.62
+After 750 games: P1=$185.77, P2=$214.23
+After 800 games: P1=$192.19, P2=$207.81
+After 850 games: P1=$197.40, P2=$202.60
+After 900 games: P1=$192.94, P2=$207.06
+After 950 games: P1=$199.59, P2=$200.41
+After 1000 games: P1=$197.61, P2=$202.39
+After 1050 games: P1=$193.20, P2=$206.80
+After 1100 games: P1=$190.95, P2=$209.05
+After 1150 games: P1=$195.97, P2=$204.03
+After 1200 games: P1=$197.09, P2=$202.91
+After 1250 games: P1=$211.80, P2=$188.20
+After 1300 games: P1=$219.17, P2=$180.83
+After 1350 games: P1=$213.59, P2=$186.41
+After 1400 games: P1=$215.26, P2=$184.74
+After 1450 games: P1=$227.26, P2=$172.74
+After 1500 games: P1=$239.61, P2=$160.39
+After 1550 games: P1=$241.18, P2=$158.82
+After 1600 games: P1=$242.08, P2=$157.92
+After 1650 games: P1=$245.09, P2=$154.91
+After 1700 games: P1=$227.17, P2=$172.83
+After 1750 games: P1=$221.26, P2=$178.74
+After 1800 games: P1=$221.77, P2=$178.23
+After 1850 games: P1=$236.64, P2=$163.36
+After 1900 games: P1=$228.43, P2=$171.57
+After 1950 games: P1=$224.58, P2=$175.42
+After 2000 games: P1=$226.36, P2=$173.64
+After 2050 games: P1=$223.46, P2=$176.54
+After 2100 games: P1=$221.77, P2=$178.23
+After 2150 games: P1=$222.59, P2=$177.41
+After 2200 games: P1=$230.03, P2=$169.97
+After 2250 games: P1=$230.90, P2=$169.10
+After 2300 games: P1=$228.34, P2=$171.66
+After 2350 games: P1=$235.46, P2=$164.54
+After 2400 games: P1=$243.46, P2=$156.54
+After 2450 games: P1=$243.69, P2=$156.31
+After 2500 games: P1=$252.59, P2=$147.41
+After 2550 games: P1=$253.01, P2=$146.99
+After 2600 games: P1=$279.49, P2=$120.51
+After 2650 games: P1=$267.37, P2=$132.63
+After 2700 games: P1=$268.50, P2=$131.50
+After 2750 games: P1=$260.42, P2=$139.58
+After 2800 games: P1=$256.32, P2=$143.68
+After 2850 games: P1=$253.17, P2=$146.83
+After 2900 games: P1=$249.47, P2=$150.53
+After 2950 games: P1=$266.51, P2=$133.49
+After 3000 games: P1=$277.85, P2=$122.15
+After 3050 games: P1=$274.20, P2=$125.80
+After 3100 games: P1=$288.60, P2=$111.40
+After 3150 games: P1=$305.51, P2=$94.49
+After 3200 games: P1=$314.01, P2=$85.99
+After 3250 games: P1=$328.72, P2=$71.28
+After 3300 games: P1=$333.09, P2=$66.91
+After 3350 games: P1=$334.32, P2=$65.68
+After 3400 games: P1=$326.40, P2=$73.60
+After 3450 games: P1=$318.04, P2=$81.96
+After 3500 games: P1=$322.12, P2=$77.88
+After 3550 games: P1=$336.20, P2=$63.80
+After 3600 games: P1=$339.34, P2=$60.66
+After 3650 games: P1=$336.48, P2=$63.52
+After 3700 games: P1=$319.63, P2=$80.37
+After 3750 games: P1=$328.27, P2=$71.73
+After 3800 games: P1=$325.48, P2=$74.52
+After 3850 games: P1=$325.16, P2=$74.84
+After 3900 games: P1=$312.43, P2=$87.57
+After 3950 games: P1=$310.47, P2=$89.53
+After 4000 games: P1=$315.13, P2=$84.87
+After 4050 games: P1=$279.29, P2=$120.71
+After 4100 games: P1=$280.24, P2=$119.76
+After 4150 games: P1=$265.48, P2=$134.52
+After 4200 games: P1=$266.78, P2=$133.22
+After 4250 games: P1=$263.36, P2=$136.64
+After 4300 games: P1=$260.73, P2=$139.27
+After 4350 games: P1=$272.01, P2=$127.99
+After 4400 games: P1=$299.21, P2=$100.79
+After 4450 games: P1=$288.99, P2=$111.01
+After 4500 games: P1=$283.63, P2=$116.37
+After 4550 games: P1=$270.10, P2=$129.90
+After 4600 games: P1=$274.10, P2=$125.90
+After 4650 games: P1=$287.92, P2=$112.08
+After 4700 games: P1=$297.18, P2=$102.82
+After 4750 games: P1=$302.65, P2=$97.35
+After 4800 games: P1=$298.05, P2=$101.95
+After 4850 games: P1=$310.81, P2=$89.19
+After 4900 games: P1=$320.63, P2=$79.37
+After 4950 games: P1=$317.03, P2=$82.97
+After 5000 games: P1=$321.55, P2=$78.45
+
+======================================================================
+FINAL RESULTS: CONSERVATIVE vs CONSERVATIVE
+Player 1 (conservative): $321.55
+Player 2 (conservative): $78.45
+Games played: 5000
+======================================================================
+
+
+
+======================================================================
+SUMMARY TABLE: ALL 9 MATCHUPS
+======================================================================
+Player 1        Player 2        P1 Final     P2 Final     Games
+----------------------------------------------------------------------
+accurate        accurate        $336.08      $63.92       5000
+accurate        aggressive      $361.95      $38.05       5000
+accurate        conservative    $211.76      $188.24      5000
+aggressive      accurate        $210.67      $189.33      5000
+aggressive      aggressive      $293.20      $106.80      5000
+aggressive      conservative    $84.54       $315.46      5000
+conservative    accurate        $399.55      $0.45        5000
+conservative    aggressive      $399.53      $0.47        5000
+conservative    conservative    $321.55      $78.45       5000
+======================================================================
+
+
+======================================================================
+SIMULATION COMPLETE!
+======================================================================
